@@ -3,6 +3,28 @@
 ## 项目概述
 实现面向生成式引擎优化（GEO）的网页处理系统，能够自动识别AI访问并返回优化后的页面版本。
 
+## 运行和使用
+
+### 1. 启动服务器
+```bash
+npm install
+npm run dev
+
+// 访问首页查看工程使用说明
+http://localhost:3000/
+
+// 解析网页内容
+// GET http://localhost:3000/parse?url=http://localhost:3000/demo
+
+// 获取GEO页面
+// GET http://localhost:3000/geo?url=http://localhost:3000/demo
+
+// 也可以换成demo2 或是在线可访问的其它网页
+
+// 使用以下命令测试AI识别功能
+curl -H "User-Agent: GPTBot" http://localhost:3000/demo
+```
+
 ## 技术栈选择
 
 选择 Node.js + Express 的原因：
