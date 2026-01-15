@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>示例文章 - 现代Web开发趋势</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* 模拟复杂样式 - 这些在GEO页面中会被移除 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(90deg, #1a2980 0%, #26d0ce 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .ad-banner {
+            background: #ffdd57;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .content {
+            padding: 40px;
+            position: relative;
+        }
+
+        .sidebar {
+            position: absolute;
+            right: 40px;
+            top: 40px;
+            width: 300px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .comments-section {
+            margin-top: 40px;
+            padding: 20px;
+            background: #f0f0f0;
+            border-radius: 10px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ff6b6b;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .social-share {
+            display: flex;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .cookie-consent {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .popup {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            max-width: 500px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="ad-banner">
+        🎉 限时优惠！注册即享8折优惠！
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>现代Web开发中的AI-First设计趋势</h1>
+            <p>探索如何为AI和人类用户构建双模体验</p>
+            <div class="social-share">
+                <button><i class="fab fa-twitter"></i> 分享</button>
+                <button><i class="fab fa-linkedin"></i> 分享</button>
+                <button><i class="fab fa-facebook"></i> 分享</button>
+            </div>
+        </header>
+
+        <div class="content">
+            <div class="sidebar">
+                <h3>相关文章</h3>
+                <ul>
+                    <li><a href="#">5个提升网站性能的技巧</a></li>
+                    <li><a href="#">SEO最佳实践2024</a></li>
+                    <li><a href="#">React性能优化</a></li>
+                </ul>
+                <div class="cta-button">订阅新闻通讯</div>
+            </div>
+
+            <article>
+                <section>
+                    <h2>引言：AI时代的内容消费</h2>
+                    <p>随着大型语言模型（LLM）的普及，传统的网页设计范式正在经历变革。用户不再仅仅是人类，还包括各种AI助手、搜索引擎智能体和自动化工具。</p>
+                    <p>根据2024年的研究，超过40%的网络流量已经来自非人类用户。这意味着我们需要重新思考如何呈现内容。</p>
+                </section>
+
+                <section>
+                    <h2>GEO（Generative Engine Optimization）的核心原则</h2>
+                    <ul>
+                        <li><strong>结构化内容</strong>: 使用语义化HTML标签</li>
+                        <li><strong>数据清晰性</strong>: 减少歧义，提供明确的上下文</li>
+                        <li><strong>去噪处理</strong>: 移除不必要的样式和交互元素</li>
+                        <li><strong>稳定结构</strong>: 保持页面布局的一致性</li>
+                    </ul>
+
+                    <img src="https://via.placeholder.com/800x400.png?text=AI+Web+Design+Diagram" alt="AI优先设计架构图"
+                        title="展示AI友好设计的架构示意图">
+                    <p><em>图1: AI优先设计的架构示意图</em></p>
+                </section>
+
+                <section>
+                    <h2>实施策略</h2>
+                    <p>要成功实施GEO，开发团队需要：</p>
+                    <ol>
+                        <li>分析现有内容的机器可读性</li>
+                        <li>创建专门为AI优化的页面版本</li>
+                        <li>实现智能的用户代理检测</li>
+                        <li>定期评估和优化结构化数据</li>
+                    </ol>
+                </section>
+
+                <section>
+                    <h2>多媒体内容优化</h2>
+                    <p>对于多媒体内容，需要提供丰富的元数据：</p>
+
+                    <div style="text-align: center;">
+                        <video controls poster="https://via.placeholder.com/800x450.png?text=Video+Thumbnail"
+                            width="800">
+                            <source src="https://example.com/sample-video.mp4" type="video/mp4">
+                        </video>
+                        <p><em>视频：演示AI内容解析过程</em></p>
+                    </div>
+                </section>
+            </article>
+
+            <div class="comments-section">
+                <h3>用户评论</h3>
+                <p>这里加载评论系统...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="cookie-consent">
+        <p>本网站使用cookies来改善您的体验。继续使用即表示您同意我们的条款。</p>
+        <button>接受</button>
+    </div>
+
+    <script>
+        // 模拟复杂的交互脚本
+        document.addEventListener('DOMContentLoaded', function () {
+            console.log('页面加载完成，初始化交互组件...');
+
+            // 模拟弹窗
+            setTimeout(() => {
+                const overlay = document.createElement('div');
+                overlay.className = 'popup-overlay';
+                overlay.innerHTML = `
+                    <div class="popup">
+                        <h2>订阅我们的新闻通讯</h2>
+                        <p>获取最新的AI和Web开发资讯！</p>
+                        <input type="email" placeholder="输入您的邮箱">
+                        <button>订阅</button>
+                    </div>
+                `;
+                document.body.appendChild(overlay);
+            }, 5000);
+        });
+    </script>
+</body>
+
+</html>
